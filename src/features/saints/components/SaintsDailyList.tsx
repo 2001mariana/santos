@@ -1,5 +1,5 @@
 import type { Saint } from "../types/saint.types"
-import SaintCard from "./SaintCard"
+import SaintCard from "./SaintDailyCard"
 
 interface SaintsListProps {
   saints: Saint[]

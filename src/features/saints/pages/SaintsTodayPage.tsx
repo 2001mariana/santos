@@ -1,5 +1,5 @@
 import { Link } from "react-router"
-import SaintsList from "../components/SaintsList"
+import SaintsList from "../components/SaintsDailyList"
 import { useSaintsByDay } from "../hooks/useSaintsByDay"
 
 function SaintsTodayPage() {

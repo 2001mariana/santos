@@ -1,6 +1,7 @@
 import { useEffect } from "react"
 import { Link } from "react-router"
 import { useState } from "react"
+import SaintCard from "../components/SaintCard"
 import { getSaints } from "../services/saints.service"
 import type { SaintSeed } from "../types/saint.types"
 
@@ -27,6 +28,11 @@ function HomePage() {
         <Link className="home__header--button" to="/saints/today">
           Click here to see today's Catholic saints
         </Link>
+      </div>
+      <div className="home__saints">
+        {saints.map((saint) => (
+          <SaintCard key={saint.id} saint={saint} />
+        ))}
       </div>
     </main>
   )
