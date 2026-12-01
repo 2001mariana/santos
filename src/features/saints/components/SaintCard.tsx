@@ -1,19 +1,8 @@
 import type { SaintSeed } from "../types/saint.types"
+import "./SaintCard.css"
 
 interface SaintCardProps {
   saint: SaintSeed
-}
-
-function formatCategory(category: string) {
-  return category.charAt(0).toUpperCase() + category.slice(1)
-}
-
-function formatDate(isoDate: string) {
-  return new Intl.DateTimeFormat("pt-BR", {
-    day: "2-digit",
-    month: "short",
-    year: "numeric",
-  }).format(new Date(`${isoDate}T00:00:00`))
 }
 
 function SaintCard({ saint }: SaintCardProps) {
@@ -30,28 +19,20 @@ function SaintCard({ saint }: SaintCardProps) {
           height={saint.image.height}
         />
         <p className="saint-profile__years">
-          {saint.birthYear}
-          <span className="saint-profile__years-separator" aria-hidden="true">
-            —
-          </span>
-          {saint.deathYear}
+          {saint.birthYear} - {saint.deathYear}
         </p>
-        <figcaption className="saint-profile__credit">
-          Foto: {saint.image.credit}
-        </figcaption>
       </figure>
 
       <div className="saint-profile__body">
         <ul className="saint-profile__categories">
           {saint.categories.map((category) => (
             <li className="saint-profile__category" key={category}>
-              {formatCategory(category)}
+              {category}
             </li>
           ))}
         </ul>
 
         <header className="saint-profile__header">
-          <p className="saint-profile__kicker">Santo do acervo</p>
           <h2 className="saint-profile__name">{saint.name}</h2>
           <p className="saint-profile__title">{saint.title}</p>
           <p className="saint-profile__lifespan">
@@ -86,13 +67,6 @@ function SaintCard({ saint }: SaintCardProps) {
             </ul>
           </section>
         )}
-
-        <footer className="saint-profile__meta">
-          <span className="saint-profile__slug">{saint.slug}</span>
-          <span className="saint-profile__updated">
-            Atualizado em {formatDate(saint.updatedAt)}
-          </span>
-        </footer>
       </div>
     </article>
   )

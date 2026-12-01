@@ -1,0 +1,79 @@
+.saint-profile {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+  max-width: 900px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.saint-profile__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.saint-profile__years {
+  margin-top: 8px;
+}
+
+.saint-profile__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.saint-profile__categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.saint-profile__category {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eee;
+}
+
+.saint-profile__name {
+  font-size: 2rem;
+}
+
+.saint-profile__title {
+  font-style: italic;
+}
+
+.saint-profile__summary,
+.saint-profile__paragraph,
+.saint-profile__miracle-text {
+  line-height: 1.5;
+}
+
+.saint-profile__paragraph + .saint-profile__paragraph {
+  margin-top: 8px;
+}
+
+.saint-profile__section-title {
+  margin-bottom: 8px;
+}
+
+.saint-profile__miracles {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+}
+
+.saint-profile__miracle {
+  padding: 12px;
+  border-left: 3px solid #b8924a;
+  background: #faf6ef;
+}
+
+.saint-profile__miracle-title {
+  margin-bottom: 4px;
+}
