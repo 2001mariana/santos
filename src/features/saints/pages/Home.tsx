@@ -17,10 +17,6 @@ function HomePage() {
     fetchSaints()
   }, [])
 
-  useEffect(() => {
-    console.log(saints)
-  }, [saints])
-
   return (
     <main className="home-page">
       <div className="home__header">

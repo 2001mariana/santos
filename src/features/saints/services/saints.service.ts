@@ -1,6 +1,6 @@
 import axios from "axios"
 import type { Saint, SaintSeed, SaintsResponse } from "../types/saint.types"
-import saints from "../mockData/seed"
+import {saints} from "../mockData/seed"
 
 const DAILY_SAINTS_BASE_URL = "https://acoci86.github.io/daily-saints"
 

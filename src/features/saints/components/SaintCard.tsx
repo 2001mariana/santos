@@ -18,9 +18,6 @@ function SaintCard({ saint }: SaintCardProps) {
           width={saint.image.width}
           height={saint.image.height}
         />
-        <p className="saint-profile__years">
-          {saint.birthYear} - {saint.deathYear}
-        </p>
       </figure>
 
       <div className="saint-profile__body">
@@ -37,10 +34,10 @@ function SaintCard({ saint }: SaintCardProps) {
           <p className="saint-profile__title">{saint.title}</p>
           <p className="saint-profile__lifespan">
             {saint.birthYear}–{saint.deathYear}
+          </p>
             <span className="saint-profile__lifespan-detail">
               {lifespan} anos de vida
             </span>
-          </p>
         </header>
 
         <p className="saint-profile__summary">{saint.summary}</p>
@@ -59,7 +56,7 @@ function SaintCard({ saint }: SaintCardProps) {
             <h3 className="saint-profile__section-title">Tradição</h3>
             <ul className="saint-profile__miracles">
               {saint.miracles.map((miracle) => (
-                <li className="saint-profile__miracle" key={miracle.id}>
+                <li  className="saint-profile__miracle" key={miracle.id}>
                   <h4 className="saint-profile__miracle-title">{miracle.title}</h4>
                   <p className="saint-profile__miracle-text">{miracle.description}</p>
                 </li>
